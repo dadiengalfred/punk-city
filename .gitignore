@@ -29,5 +29,5 @@ test.png
 node_modules/*
 *.txt
 .DS_Store
-config.bat
 node_modules
+.env
